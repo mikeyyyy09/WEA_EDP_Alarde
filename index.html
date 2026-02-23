@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚔️ Window Quest</title>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Cinzel:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING OVERLAY -->
+  <div id="loading-overlay">
+    <div class="loading-rune">🏰</div>
+    <div class="loading-title">WINDOW QUEST</div>
+    <div class="loading-text">Loading your quest…</div>
+    <div class="loading-bar-wrap">
+      <div class="loading-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div id="progress-bar"></div>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div class="hud-label">Viewport</div>
+    <div class="hud-value" id="hud-size">— × —</div>
+    <div class="hud-label">Device</div>
+    <div class="hud-device desktop" id="hud-device">DESKTOP</div>
+  </div>
+
+  <!-- BOSS BANNER -->
+  <div id="boss-banner">⚠️ BOSS APPROACHING! ⚠️</div>
+
+  <!-- VICTORY SCREEN -->
+  <div id="victory">
+    <div class="victory-icon">🏆</div>
+    <div class="victory-title">QUEST COMPLETE!</div>
+    <div class="victory-sub">You have conquered all the levels, brave adventurer.</div>
+    <button class="btn-restart" onclick="window.scrollTo({top:0,behavior:'smooth'});document.getElementById('victory').classList.remove('show')">⚔️ Play Again</button>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-stars" id="hero-stars"></div>
+    <div class="hero-emblem">⚔️</div>
+    <h1 class="hero-title">START QUEST</h1>
+    <p class="hero-sub">A WINDOW EVENTS ADVENTURE</p>
+    <p class="hero-scroll-hint">↓ Scroll to begin your journey ↓</p>
+  </section>
+
+  <!-- LEVEL 1 -->
+  <section class="level-section level-1 locked" data-level="1" data-unlock-at="5">
+    <div class="level-content">
+      <div class="level-badge">Level I</div>
+      <h2 class="level-title">The Enchanted Forest</h2>
+      <p class="level-desc">Ancient trees whisper secrets of the DOM. The <code>window.onload</code> spell was cast — every element breathed to life as your quest began.</p>
+    </div>
+    <div class="level-visual">
+      <div class="level-icon-wrap">
+        🌲
+        <span class="lock-indicator">🔒</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✧ ✦ ✧ ✦</div>
+
+  <!-- LEVEL 2 -->
+  <section class="level-section level-2 locked" data-level="2" data-unlock-at="20">
+    <div class="level-content">
+      <div class="level-badge">Level II</div>
+      <h2 class="level-title">The Crystal Caverns</h2>
+      <p class="level-desc">Shimmering crystals reshape as you resize the viewport. The <code>resize</code> spell — throttled to 16ms — updates your HUD without lag.</p>
+    </div>
+    <div class="level-visual">
+      <div class="level-icon-wrap">
+        💎
+        <span class="lock-indicator">🔒</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✧ ✦ ✧ ✦</div>
+
+  <!-- LEVEL 3 -->
+  <section class="level-section level-3 locked" data-level="3" data-unlock-at="38">
+    <div class="level-content">
+      <div class="level-badge">Level III</div>
+      <h2 class="level-title">The Sky Citadel</h2>
+      <p class="level-desc">High above the clouds, the progress bar fills with every pixel scrolled. The <code>scroll</code> incantation — throttled — tracks your ascent smoothly.</p>
+    </div>
+    <div class="level-visual">
+      <div class="level-icon-wrap">
+        🏯
+        <span class="lock-indicator">🔒</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✧ ✦ ✧ ✦</div>
+
+  <!-- LEVEL 4 -->
+  <section class="level-section level-4 locked" data-level="4" data-unlock-at="55">
+    <div class="level-content">
+      <div class="level-badge">Level IV</div>
+      <h2 class="level-title">The Volcanic Wastes</h2>
+      <p class="level-desc">Brimstone and ash surround you. The ground shakes — a debounced <code>resize</code> echo keeps the kingdom stable even in chaos.</p>
+    </div>
+    <div class="level-visual">
+      <div class="level-icon-wrap">
+        🌋
+        <span class="lock-indicator">🔒</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✧ ✦ ✧ ✦</div>
+
+  <!-- LEVEL 5 -->
+  <section class="level-section level-5 locked" data-level="5" data-unlock-at="70">
+    <div class="level-content">
+      <div class="level-badge">Level V</div>
+      <h2 class="level-title">The Shadow Gate</h2>
+      <p class="level-desc">You can feel the Boss's presence beyond this gate. 70% of the scroll realm has been traversed — the warning banner rises from the abyss.</p>
+    </div>
+    <div class="level-visual">
+      <div class="level-icon-wrap">
+        🌑
+        <span class="lock-indicator">🔒</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOSS -->
+  <section id="boss-section" class="locked">
+    <div class="boss-glow"></div>
+    <div class="boss-emblem">🐉</div>
+    <h2 class="boss-title">THE FINAL BOSS</h2>
+    <p class="boss-sub">LORD OF THE DOM</p>
+    <p class="boss-desc">You have scrolled to the very edge of the realm and conquered all five levels. The Dragon of the Viewport bows before your mastery of window events.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
